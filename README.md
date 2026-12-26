@@ -5,7 +5,7 @@
   </picture></a>
 </p>
 
-### Languages & tools
+### <a name="languages--tools" href="#languages--tools"><img src="./assets/profile/languages.svg" alt="Languages &amp; tools" align="middle"></a>
 
 <p>
   <a href="https://github.com/bbYcH?tab=repositories&amp;language=python" title="Python · View my Python repositories"><img src="./assets/profile/tools/Python-Dark.svg" width="49" height="70" alt="Python"></a>
@@ -20,7 +20,7 @@
   <a href="https://www.microsoft.com/en-us/microsoft-365/visio" title="Microsoft Visio"><img src="./assets/profile/tools/Visio.svg" width="49" height="70" alt="Microsoft Visio"></a>
 </p>
 
-### GitHub activity
+### <a name="github-activity" href="#github-activity"><img src="./assets/profile/activity.svg" alt="GitHub activity" align="middle"></a>
 
 <p>
   <a href="https://github.com/bbYcH?tab=repositories" title="Browse my repositories"><img width="100%" src="./assets/profile/snake.svg" alt="An animated snake weaving through a grid that spells bbYcH"></a>
