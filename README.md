@@ -20,15 +20,6 @@
   <a href="https://www.microsoft.com/en-us/microsoft-365/visio" title="Microsoft Visio"><img src="./assets/profile/tools/Visio.svg" width="49" height="70" alt="Microsoft Visio"></a>
 </p>
 
-<details>
-<summary>Libraries &amp; solvers</summary>
-
-**Libraries**<br>[Pyomo](https://github.com/Pyomo/pyomo) · [pandapower](https://github.com/e2nIEE/pandapower) · [YALMIP](https://github.com/yalmip/YALMIP) · [MATPOWER](https://github.com/MATPOWER/matpower)
-
-**Solvers**<br>[Gurobi](https://www.gurobi.com/product) · [MOSEK](https://www.mosek.com/) · [CPLEX](https://www.ibm.com/products/ilog-cplex-optimization-studio/cplex-optimizer) · [COPT](https://shanshu.ai/copt/) · [IPOPT](https://www.coin-or.org/Ipopt/) · [Knitro](https://www.artelys.com/solvers/knitro/)
-
-</details>
-
 ### GitHub activity
 
 <p>
