@@ -31,7 +31,7 @@
 </p>
 
 <details>
-<summary>WakaTime snapshot</summary>
+<summary><picture><img src="./assets/profile/wakatime.svg" alt="WakaTime snapshot" align="middle"></picture></summary>
 
 <!--START_SECTION:waka-->
 **I'm an Early 🐤** 
