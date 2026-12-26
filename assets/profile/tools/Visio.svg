@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="56" height="72" viewBox="0 0 56 72" role="img" aria-labelledby="name">
+<svg xmlns="http://www.w3.org/2000/svg" width="49" height="70" viewBox="0 0 49 70" role="img" aria-labelledby="name">
 <title id="name">Microsoft Visio</title>
 <style>
   text{font:500 10.5px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.18px;fill:#3c4d65}
   @media(prefers-color-scheme:dark){text{fill:#c3d2e8}}
 </style>
-<svg xmlns="http://www.w3.org/2000/svg" x="6" y="3" width="44" height="44" viewBox="0 0 256 256">
+<svg xmlns="http://www.w3.org/2000/svg" x="3.5" y="3" width="42" height="42" viewBox="0 0 256 256">
   <rect width="256" height="256" rx="60" fill="#242938"/>
   <svg x="28" y="32" width="200" height="192" viewBox="0 0 2112.25 2011.641">
 <path fill="#2B7CD3" d="M1148.159,502.913h872.057c50.829,0,92.034,41.205,92.034,92.034v821.766
@@ -51,5 +51,5 @@
 	L523.033,1153.084z"/>
   </svg>
 </svg>
-<text x="28" y="61" text-anchor="middle">Visio</text>
+<text x="24.5" y="59" text-anchor="middle">Visio</text>
 </svg>

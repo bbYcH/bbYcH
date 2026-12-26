@@ -8,16 +8,16 @@
 ### Languages & tools
 
 <p>
-  <a href="https://github.com/bbYcH?tab=repositories&amp;language=python" title="Python · View my Python repositories"><img src="./assets/profile/tools/Python-Dark.svg" width="55" height="71" alt="Python"></a>
-  <a href="https://github.com/bbYcH?tab=repositories&amp;language=matlab" title="MATLAB · View my MATLAB repositories"><img src="./assets/profile/tools/Matlab-Dark.svg" width="55" height="71" alt="MATLAB"></a>
-  <a href="https://en.cppreference.com/c" title="C language reference"><img src="./assets/profile/tools/C.svg" width="55" height="71" alt="C"></a>
-  <a href="https://www.latex-project.org/" title="LaTeX"><img src="./assets/profile/tools/LaTeX-Dark.svg" width="55" height="71" alt="LaTeX"></a>
-  <a href="https://ubuntu.com/" title="Ubuntu"><img src="./assets/profile/tools/Ubuntu-Dark.svg" width="55" height="71" alt="Ubuntu"></a>
-  <a href="https://www.jetbrains.com/pycharm/" title="PyCharm"><img src="./assets/profile/tools/PyCharm-Dark.svg" width="55" height="71" alt="PyCharm"></a>
-  <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="./assets/profile/tools/VSCode-Dark.svg" width="55" height="71" alt="Visual Studio Code"></a>
-  <a href="https://developer.adobe.com/illustrator/" title="Adobe Illustrator · Developer resources"><img src="./assets/profile/tools/Illustrator.svg" width="55" height="71" alt="Adobe Illustrator"></a>
-  <a href="https://developer.adobe.com/photoshop/" title="Adobe Photoshop · Developer resources"><img src="./assets/profile/tools/Photoshop.svg" width="55" height="71" alt="Adobe Photoshop"></a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/visio" title="Microsoft Visio"><img src="./assets/profile/tools/Visio.svg" width="55" height="71" alt="Microsoft Visio"></a>
+  <a href="https://github.com/bbYcH?tab=repositories&amp;language=python" title="Python · View my Python repositories"><img src="./assets/profile/tools/Python-Dark.svg" width="49" height="70" alt="Python"></a>
+  <a href="https://github.com/bbYcH?tab=repositories&amp;language=matlab" title="MATLAB · View my MATLAB repositories"><img src="./assets/profile/tools/Matlab-Dark.svg" width="49" height="70" alt="MATLAB"></a>
+  <a href="https://en.cppreference.com/c" title="C language reference"><img src="./assets/profile/tools/C.svg" width="49" height="70" alt="C"></a>
+  <a href="https://www.latex-project.org/" title="LaTeX"><img src="./assets/profile/tools/LaTeX-Dark.svg" width="49" height="70" alt="LaTeX"></a>
+  <a href="https://ubuntu.com/" title="Ubuntu"><img src="./assets/profile/tools/Ubuntu-Dark.svg" width="49" height="70" alt="Ubuntu"></a>
+  <a href="https://www.jetbrains.com/pycharm/" title="PyCharm"><img src="./assets/profile/tools/PyCharm-Dark.svg" width="49" height="70" alt="PyCharm"></a>
+  <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="./assets/profile/tools/VSCode-Dark.svg" width="49" height="70" alt="Visual Studio Code"></a>
+  <a href="https://developer.adobe.com/illustrator/" title="Adobe Illustrator · Developer resources"><img src="./assets/profile/tools/Illustrator.svg" width="49" height="70" alt="Adobe Illustrator"></a>
+  <a href="https://developer.adobe.com/photoshop/" title="Adobe Photoshop · Developer resources"><img src="./assets/profile/tools/Photoshop.svg" width="49" height="70" alt="Adobe Photoshop"></a>
+  <a href="https://www.microsoft.com/en-us/microsoft-365/visio" title="Microsoft Visio"><img src="./assets/profile/tools/Visio.svg" width="49" height="70" alt="Microsoft Visio"></a>
 </p>
 
 <details>
