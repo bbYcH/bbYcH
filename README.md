@@ -5,47 +5,35 @@
   </picture></a>
 </p>
 
-<p align="center">
-  <a href="https://bbych.github.io/"><strong>Homepage</strong></a>&ensp;·&ensp;<a href="https://bbych.github.io/zh/"><strong>中文主页</strong></a>&ensp;·&ensp;<a href="https://github.com/bbYcH?tab=repositories"><strong>Repositories</strong></a>
-</p>
-
-### Research interests
+### Languages & tools
 
 <p>
-  <a href="https://bbych.github.io/#topics" title="Open research interests on the academic homepage"><picture>
-    <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/bbYcH/bbYcH/main/assets/profile/interests-compact.svg">
-    <img width="100%" src="./assets/profile/interests.svg" alt="Integrated energy systems · Transportation electrification · Peer-to-peer energy trading">
-  </picture></a>
+  <a href="https://github.com/bbYcH?tab=repositories&amp;language=python" title="Python · View my Python repositories"><img src="./assets/profile/tools/Python-Dark.svg" width="55" height="71" alt="Python"></a>
+  <a href="https://github.com/bbYcH?tab=repositories&amp;language=matlab" title="MATLAB · View my MATLAB repositories"><img src="./assets/profile/tools/Matlab-Dark.svg" width="55" height="71" alt="MATLAB"></a>
+  <a href="https://en.cppreference.com/c" title="C language reference"><img src="./assets/profile/tools/C.svg" width="55" height="71" alt="C"></a>
+  <a href="https://www.latex-project.org/" title="LaTeX"><img src="./assets/profile/tools/LaTeX-Dark.svg" width="55" height="71" alt="LaTeX"></a>
+  <a href="https://ubuntu.com/" title="Ubuntu"><img src="./assets/profile/tools/Ubuntu-Dark.svg" width="55" height="71" alt="Ubuntu"></a>
+  <a href="https://www.jetbrains.com/pycharm/" title="PyCharm"><img src="./assets/profile/tools/PyCharm-Dark.svg" width="55" height="71" alt="PyCharm"></a>
+  <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="./assets/profile/tools/VSCode-Dark.svg" width="55" height="71" alt="Visual Studio Code"></a>
+  <a href="https://developer.adobe.com/illustrator/" title="Adobe Illustrator · Developer resources"><img src="./assets/profile/tools/Illustrator.svg" width="55" height="71" alt="Adobe Illustrator"></a>
+  <a href="https://developer.adobe.com/photoshop/" title="Adobe Photoshop · Developer resources"><img src="./assets/profile/tools/Photoshop.svg" width="55" height="71" alt="Adobe Photoshop"></a>
+  <a href="https://www.microsoft.com/en-us/microsoft-365/visio" title="Microsoft Visio"><img src="./assets/profile/tools/Visio.svg" width="55" height="71" alt="Microsoft Visio"></a>
 </p>
 
 <details>
-<summary><strong>Methods &amp; tools</strong></summary>
+<summary>Libraries &amp; solvers</summary>
 
-<p>
-  <a href="https://bbych.github.io/#methods" title="Open methods and tools on the academic homepage"><picture>
-    <source media="(max-width: 960px)" srcset="https://raw.githubusercontent.com/bbYcH/bbYcH/main/assets/profile/methods-compact.svg">
-    <img width="100%" src="./assets/profile/methods.svg" alt="Reinforcement learning · Mathematical optimization · Simulation in Python">
-  </picture></a>
-</p>
+**Libraries**<br>[Pyomo](https://github.com/Pyomo/pyomo) · [pandapower](https://github.com/e2nIEE/pandapower) · [YALMIP](https://github.com/yalmip/YALMIP) · [MATPOWER](https://github.com/MATPOWER/matpower)
 
-| Area | Toolkit |
-| :--- | :--- |
-| Languages | [Python](https://github.com/bbYcH?tab=repositories&language=python "View my Python repositories") · [MATLAB](https://github.com/bbYcH?tab=repositories&language=matlab "View my MATLAB repositories") · C · LaTeX |
-| Power systems | [pandapower](https://github.com/e2nIEE/pandapower) · [MATPOWER](https://github.com/MATPOWER/matpower) |
-| Modeling | [Pyomo](https://github.com/Pyomo/pyomo) · [YALMIP](https://github.com/yalmip/YALMIP) |
-| Solvers | Gurobi · MOSEK · CPLEX · COPT · IPOPT · Knitro |
-| Environment | Ubuntu · PyCharm · VS Code |
-| Visualization | Illustrator · Photoshop · Visio |
+**Solvers**<br>[Gurobi](https://www.gurobi.com/product) · [MOSEK](https://www.mosek.com/) · [CPLEX](https://www.ibm.com/products/ilog-cplex-optimization-studio/cplex-optimizer) · [COPT](https://shanshu.ai/copt/) · [IPOPT](https://www.coin-or.org/Ipopt/) · [Knitro](https://www.artelys.com/solvers/knitro/)
 
 </details>
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+### GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bbYcH/bbYcH/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" alt="Animated contribution history for bbYcH" src="https://raw.githubusercontent.com/bbYcH/bbYcH/output/github-contribution-grid-snake.svg">
-</picture>
+<p>
+  <a href="https://github.com/bbYcH?tab=repositories" title="Browse my repositories"><img width="100%" src="./assets/profile/snake.svg" alt="An animated snake weaving through a grid that spells bbYcH"></a>
+</p>
 
 <details>
 <summary>WakaTime snapshot</summary>
@@ -100,7 +88,5 @@ SCSS                     1 repo              ██░░░░░░░░░�
 
  Last Updated on 21/01/2026 19:05:15 UTC
 <!--END_SECTION:waka-->
-
-</details>
 
 </details>

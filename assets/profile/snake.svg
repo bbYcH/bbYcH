@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="160" viewBox="-16 -8 880 160" role="img" aria-labelledby="title desc">
+<title id="title">bbYcH · Snake</title>
+<desc id="desc">A green snake follows a continuous path through pixel letters spelling bbYcH. This graphic is decorative.</desc>
+<style>
+:root{--grid:#ebeff6;--l0:#1473ec;--l1:#245dea;--l2:#364ce3;--l3:#5543dc;--l4:#7048d9;--head:#00694e;--snake:#00a67b;--crumb:#32b895;--eyes:#fff}
+@media(prefers-color-scheme:dark){
+  :root{--grid:#202d40;--l0:#56c3ff;--l1:#589cff;--l2:#7a8fff;--l3:#9e8dff;--l4:#b28cff;--head:#6bffce;--snake:#27e6aa;--crumb:#3fbb98;--eyes:#08382d}
+}
+@media (prefers-reduced-motion:no-preference){
+  .segment,.eyes,.bite,.food{animation-duration:20460ms;animation-iteration-count:infinite;animation-timing-function:linear}
+  .segment{animation-name:move}
+  .eyes{animation-name:look;animation-timing-function:steps(1,end)}
+  .bite{animation-name:nibble}
+  .food{animation-name:snack}
+  @keyframes nibble{0%,1.5%{opacity:.12}8%,99.6%{opacity:1}100%{opacity:.12}}
+  @keyframes snack{0%,26%{opacity:0}31%,99.6%{opacity:1}100%{opacity:0}}
+  @keyframes move{
+  0%{transform:translate(40px,104px)}
+  1.6129%{transform:translate(40px,56px)}
+  3.76344%{transform:translate(104px,56px)}
+  4.83871%{transform:translate(104px,24px)}
+  6.98925%{transform:translate(168px,24px)}
+  10.21505%{transform:translate(168px,120px)}
+  12.36559%{transform:translate(232px,120px)}
+  14.51613%{transform:translate(232px,56px)}
+  15.5914%{transform:translate(200px,56px)}
+  16.66667%{transform:translate(200px,24px)}
+  19.35484%{transform:translate(280px,24px)}
+  22.58065%{transform:translate(280px,120px)}
+  24.73118%{transform:translate(344px,120px)}
+  26.88172%{transform:translate(344px,56px)}
+  27.95699%{transform:translate(312px,56px)}
+  29.03226%{transform:translate(312px,24px)}
+  31.72043%{transform:translate(392px,24px)}
+  32.7957%{transform:translate(392px,56px)}
+  33.87097%{transform:translate(424px,56px)}
+  36.02151%{transform:translate(424px,120px)}
+  37.63441%{transform:translate(472px,120px)}
+  40.32258%{transform:translate(472px,40px)}
+  40.86022%{transform:translate(456px,40px)}
+  41.39785%{transform:translate(456px,24px)}
+  43.54839%{transform:translate(520px,24px)}
+  44.62366%{transform:translate(520px,56px)}
+  45.16129%{transform:translate(504px,56px)}
+  47.31183%{transform:translate(504px,120px)}
+  49.46237%{transform:translate(568px,120px)}
+  51.6129%{transform:translate(568px,56px)}
+  53.22581%{transform:translate(616px,56px)}
+  55.37634%{transform:translate(616px,120px)}
+  57.52688%{transform:translate(680px,120px)}
+  60.75269%{transform:translate(680px,24px)}
+  62.36559%{transform:translate(728px,24px)}
+  63.97849%{transform:translate(728px,72px)}
+  66.12903%{transform:translate(792px,72px)}
+  67.2043%{transform:translate(792px,40px)}
+  68.27957%{transform:translate(824px,40px)}
+  70.96774%{transform:translate(824px,120px)}
+  73.11828%{transform:translate(760px,120px)}
+  73.65591%{transform:translate(760px,104px)}
+  75.26882%{transform:translate(712px,104px)}
+  76.34409%{transform:translate(712px,136px)}
+  97.31183%{transform:translate(88px,136px)}
+  98.3871%{transform:translate(88px,104px)}
+  100%{transform:translate(40px,104px)}
+  }
+  @keyframes look{
+  0%{transform:rotate(-90deg)}
+  1.6129%{transform:rotate(0deg)}
+  3.76344%{transform:rotate(-90deg)}
+  4.83871%{transform:rotate(0deg)}
+  6.98925%{transform:rotate(90deg)}
+  10.21505%{transform:rotate(0deg)}
+  12.36559%{transform:rotate(-90deg)}
+  14.51613%{transform:rotate(180deg)}
+  15.5914%{transform:rotate(-90deg)}
+  16.66667%{transform:rotate(0deg)}
+  19.35484%{transform:rotate(90deg)}
+  22.58065%{transform:rotate(0deg)}
+  24.73118%{transform:rotate(-90deg)}
+  26.88172%{transform:rotate(180deg)}
+  27.95699%{transform:rotate(-90deg)}
+  29.03226%{transform:rotate(0deg)}
+  31.72043%{transform:rotate(90deg)}
+  32.7957%{transform:rotate(0deg)}
+  33.87097%{transform:rotate(90deg)}
+  36.02151%{transform:rotate(0deg)}
+  37.63441%{transform:rotate(-90deg)}
+  40.32258%{transform:rotate(180deg)}
+  40.86022%{transform:rotate(-90deg)}
+  41.39785%{transform:rotate(0deg)}
+  43.54839%{transform:rotate(90deg)}
+  44.62366%{transform:rotate(180deg)}
+  45.16129%{transform:rotate(90deg)}
+  47.31183%{transform:rotate(0deg)}
+  49.46237%{transform:rotate(-90deg)}
+  51.6129%{transform:rotate(0deg)}
+  53.22581%{transform:rotate(90deg)}
+  55.37634%{transform:rotate(0deg)}
+  57.52688%{transform:rotate(-90deg)}
+  60.75269%{transform:rotate(0deg)}
+  62.36559%{transform:rotate(90deg)}
+  63.97849%{transform:rotate(0deg)}
+  66.12903%{transform:rotate(-90deg)}
+  67.2043%{transform:rotate(0deg)}
+  68.27957%{transform:rotate(90deg)}
+  70.96774%{transform:rotate(180deg)}
+  73.11828%{transform:rotate(-90deg)}
+  73.65591%{transform:rotate(180deg)}
+  75.26882%{transform:rotate(90deg)}
+  76.34409%{transform:rotate(180deg)}
+  97.31183%{transform:rotate(-90deg)}
+  98.3871%{transform:rotate(180deg)}
+  100%{transform:rotate(-90deg)}
+  }
+}
+</style>
+<defs>
+  <pattern id="board" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect x="2" y="2" width="12" height="12" rx="3" fill="var(--grid)"/>
+  </pattern>
+</defs>
+<rect width="848" height="144" fill="url(#board)"/>
+  <rect x="161.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-20350ms"/>
+  <rect x="161.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-20240ms"/>
+  <rect x="161.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-20130ms"/>
+  <rect x="177.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l0)"/>
+  <rect x="193.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-18590ms"/>
+  <rect x="209.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-18700ms"/>
+  <rect x="161.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-20020ms"/>
+  <rect x="225.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-18920ms"/>
+  <rect x="161.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19910ms"/>
+  <rect x="225.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19030ms"/>
+  <rect x="161.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19800ms"/>
+  <rect x="225.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19140ms"/>
+  <rect x="161.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19690ms"/>
+  <rect x="177.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19580ms"/>
+  <rect x="193.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19470ms"/>
+  <rect x="209.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l0)" class="bite" style="animation-delay:-19360ms"/>
+  <rect x="273.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17820ms"/>
+  <rect x="273.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17710ms"/>
+  <rect x="273.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17600ms"/>
+  <rect x="289.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l1)"/>
+  <rect x="305.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16060ms"/>
+  <rect x="321.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16170ms"/>
+  <rect x="273.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17490ms"/>
+  <rect x="337.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16390ms"/>
+  <rect x="273.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17380ms"/>
+  <rect x="337.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16500ms"/>
+  <rect x="273.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17270ms"/>
+  <rect x="337.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16610ms"/>
+  <rect x="273.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17160ms"/>
+  <rect x="289.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-17050ms"/>
+  <rect x="305.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16940ms"/>
+  <rect x="321.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l1)" class="bite" style="animation-delay:-16830ms"/>
+  <rect x="385.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-15290ms"/>
+  <rect x="449.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-13310ms"/>
+  <rect x="385.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-15180ms"/>
+  <rect x="449.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-13420ms"/>
+  <rect x="401.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-14960ms"/>
+  <rect x="433.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l2)"/>
+  <rect x="417.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-14740ms"/>
+  <rect x="417.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-14630ms"/>
+  <rect x="417.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-14520ms"/>
+  <rect x="417.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l2)" class="bite" style="animation-delay:-14410ms"/>
+  <rect x="513.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-12650ms"/>
+  <rect x="529.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l3)"/>
+  <rect x="545.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l3)"/>
+  <rect x="561.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-11220ms"/>
+  <rect x="497.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-12430ms"/>
+  <rect x="497.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-12320ms"/>
+  <rect x="497.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-12210ms"/>
+  <rect x="513.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-11990ms"/>
+  <rect x="529.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-11880ms"/>
+  <rect x="545.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-11770ms"/>
+  <rect x="561.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l3)" class="bite" style="animation-delay:-11660ms"/>
+  <rect x="609.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l4)"/>
+  <rect x="673.75" y="17.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9350ms"/>
+  <rect x="609.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l4)"/>
+  <rect x="673.75" y="33.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9460ms"/>
+  <rect x="609.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10890ms"/>
+  <rect x="673.75" y="49.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9570ms"/>
+  <rect x="609.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10780ms"/>
+  <rect x="625.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l4)"/>
+  <rect x="641.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l4)"/>
+  <rect x="657.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l4)"/>
+  <rect x="673.75" y="65.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9680ms"/>
+  <rect x="609.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10670ms"/>
+  <rect x="673.75" y="81.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9790ms"/>
+  <rect x="609.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10560ms"/>
+  <rect x="673.75" y="97.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-9900ms"/>
+  <rect x="609.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10450ms"/>
+  <rect x="673.75" y="113.75" width="12.5" height="12.5" rx="3" fill="var(--l4)" class="bite" style="animation-delay:-10010ms"/>
+  <circle cx="40" cy="72" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-1100ms"/>
+  <circle cx="104" cy="40" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-440ms"/>
+  <circle cx="744" cy="72" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-8580ms"/>
+  <circle cx="824" cy="88" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-7480ms"/>
+  <circle cx="552" cy="136" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-5060ms"/>
+  <circle cx="296" cy="136" r="3.6" fill="var(--crumb)" class="food" style="animation-delay:-3300ms"/>
+  <g class="segment" style="transform:translate(56px,56px);animation-delay:-440ms"><rect x="-5.27" y="-5.27" width="10.54" height="10.54" rx="3.64" fill="var(--snake)" opacity="0.28"/></g>
+  <g class="segment" style="transform:translate(72px,56px);animation-delay:-550ms"><rect x="-5.58" y="-5.58" width="11.16" height="11.16" rx="3.86" fill="var(--snake)" opacity="0.37"/></g>
+  <g class="segment" style="transform:translate(88px,56px);animation-delay:-660ms"><rect x="-5.89" y="-5.89" width="11.78" height="11.78" rx="4.08" fill="var(--snake)" opacity="0.46"/></g>
+  <g class="segment" style="transform:translate(104px,56px);animation-delay:-770ms"><rect x="-6.2" y="-6.2" width="12.4" height="12.4" rx="4.3" fill="var(--snake)" opacity="0.55"/></g>
+  <g class="segment" style="transform:translate(104px,40px);animation-delay:-880ms"><rect x="-6.51" y="-6.51" width="13.02" height="13.02" rx="4.52" fill="var(--snake)" opacity="0.64"/></g>
+  <g class="segment" style="transform:translate(104px,24px);animation-delay:-990ms"><rect x="-6.82" y="-6.82" width="13.64" height="13.64" rx="4.74" fill="var(--snake)" opacity="0.73"/></g>
+  <g class="segment" style="transform:translate(120px,24px);animation-delay:-1100ms"><rect x="-7.13" y="-7.13" width="14.26" height="14.26" rx="4.96" fill="var(--snake)" opacity="0.82"/></g>
+  <g class="segment" style="transform:translate(136px,24px);animation-delay:-1210ms"><rect x="-7.44" y="-7.44" width="14.88" height="14.88" rx="5.18" fill="var(--snake)" opacity="0.91"/></g>
+  <g class="segment" style="transform:translate(152px,24px);animation-delay:-1320ms"><rect x="-7.75" y="-7.75" width="15.5" height="15.5" rx="5.4" fill="var(--head)" opacity="1.00"/><g class="eyes" style="animation-delay:-1320ms" fill="var(--eyes)"><circle cx="3.15" cy="-3" r="1.46"/><circle cx="3.15" cy="3" r="1.46"/></g></g>
+</svg>
